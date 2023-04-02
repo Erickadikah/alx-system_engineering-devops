@@ -9,6 +9,8 @@ import requests
 import sys
 
 
+import utils.transport
+import utils.session
 API = "https://jsonplaceholder.typicode.com"
 """REST API """
 
